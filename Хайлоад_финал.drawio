@@ -1,0 +1,681 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram id="dcOverview" name="00 Общая схема ДЦ">
+    <mxGraphModel dx="4405" dy="2371" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3402" pageHeight="1700" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="clientBand" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#b9c8d8;connectable=1;movable=1;" value="" vertex="1">
+          <mxGeometry height="288.9" width="2692.75" x="74.25" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="clientBandTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#344b62;fontStyle=1;connectable=0;" value="СЛОЙ 1   Клиенты и внешние точки входа" vertex="1">
+          <mxGeometry height="46.4" width="434.45" x="84.00000000000001" y="374.8" as="geometry" />
+        </mxCell>
+        <mxCell id="viewer" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Зритель&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;гость или вошедший пользователь&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70.76" width="319.2" x="191.14999999999998" y="443.42" as="geometry" />
+        </mxCell>
+        <mxCell id="streamer" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Стример&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;панель управления эфиром&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70.76" width="319.2" x="191.14999999999998" y="557.02" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Браузер&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;веб-приложение и HLS-плеер&lt;/span&gt;" vertex="1">
+          <mxGeometry height="82.96" width="319.2" x="759.4999999999999" y="483.72" as="geometry" />
+        </mxCell>
+        <mxCell id="dns" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#344b62;fillColor=#edf1f6;strokeColor=#b9c8d8;strokeWidth=1.5;" value="&lt;b&gt;GeoDNS&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;возвращает IP NGINX выбранного ДЦ&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75.64" width="336" x="1395.73" y="429.78" as="geometry" />
+        </mxCell>
+        <mxCell id="obs" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;OBS&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;стример вводит сервер и ключ&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75.64" width="336" x="1838.23" y="499" as="geometry" />
+        </mxCell>
+        <mxCell id="cdn" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;Внешняя CDN&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;Anycast edge · кеш статики и HLS&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75.64" width="376.32" x="2260.33" y="440.98" as="geometry" />
+        </mxCell>
+        <mxCell id="regionBand" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#b9c8d8;connectable=0;movable=0;html=1;align=center;verticalAlign=middle;fontSize=38;fontStyle=1;fontColor=#172c46;" value="СЛОЙ 2 · Региональный ДЦ Сингапур" vertex="1">
+          <mxGeometry height="210" width="2421" x="215" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="commonBand" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#b9c8d8;connectable=1;movable=1;" value="" vertex="1">
+          <mxGeometry height="394.9" width="2692.75" x="74.25" y="1192" as="geometry" />
+        </mxCell>
+        <mxCell id="commonBandTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#344b62;fontStyle=1;connectable=0;" value="СЛОЙ 3   Общие данные и управляющий контур" vertex="1">
+          <mxGeometry height="46.4" width="3199.5" x="77.75" y="1192" as="geometry" />
+        </mxCell>
+        <mxCell id="fraControlBoxTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#1d4168;fontStyle=1;connectable=0;" value="Франкфурт · управляющие сервисы и мастер-данные" vertex="1">
+          <mxGeometry height="46.4" width="561.7" x="89" y="1514" as="geometry" />
+        </mxCell>
+        <mxCell id="controlApi" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Управляющий API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;операции на primary · домены&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75.64" width="338.24" x="215" y="1231.5" as="geometry" />
+        </mxCell>
+        <mxCell id="routing" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Routing Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;основной и резервные домены&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75.64" width="319.2" x="658.5500000000001" y="1231.5" as="geometry" />
+        </mxCell>
+        <mxCell id="registry" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Redis Cluster · реестр&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;CLUSTER_REGISTRY · загрузка регионов&lt;br&gt;heartbeat каждые 5 с&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75.64" width="362.88" x="1085.58" y="1231.5" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Kafka broker / controller&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;EVENT_LOG · chat.messages&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75.64" width="338.24" x="1558.25" y="1231.5" as="geometry" />
+        </mxCell>
+        <mxCell id="chatWriter" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#205143;fillColor=#e8f6f1;strokeColor=#94c7b4;strokeWidth=1.5;" value="&lt;b&gt;Chat writer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;пакетно пишет историю&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75.64" width="436.8" x="2015.22" y="1231.5" as="geometry" />
+        </mxCell>
+        <mxCell id="corePool" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#344b62;fillColor=#edf1f6;strokeColor=#b9c8d8;strokeWidth=1.5;" value="&lt;b&gt;PgBouncer · Core&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;пул подключений к Core&lt;/span&gt;" vertex="1">
+          <mxGeometry height="78.08" width="338.24" x="215" y="1352.3799999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="coreDb" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Core PostgreSQL · primary&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 15px; color: rgb(69, 87, 107);&quot;&gt;USERS · SESSIONS · FOLLOWS&lt;br&gt;CHANNELS · CATEGORIES · STREAMS&lt;/span&gt;" vertex="1">
+          <mxGeometry height="87.84" width="386.4" x="665.44" y="1347.4999999999995" as="geometry" />
+        </mxCell>
+        <mxCell id="startWorker" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Worker стартов&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;читает старты и подписки&lt;/span&gt;" vertex="1">
+          <mxGeometry height="78.08" width="297.92" x="1157.21" y="1352.3799999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="chatDb" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Chat Master PostgreSQL&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;MESSAGES · история чата&lt;/span&gt;" vertex="1">
+          <mxGeometry height="78.08" width="338.24" x="1558.25" y="1352.3799999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="chatPool" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#344b62;fillColor=#edf1f6;strokeColor=#b9c8d8;strokeWidth=1.5;" value="&lt;b&gt;PgBouncer · Chat&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;пул подключений к истории&lt;/span&gt;" vertex="1">
+          <mxGeometry height="78.08" width="436.8" x="2015.22" y="1352.3799999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="sqlBackup" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Ceph RGW · отдельный backup-bucket SQL&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;полные и дифференциальные копии + WAL · 30 суток&lt;/span&gt;" vertex="1">
+          <mxGeometry height="63.44" width="717.92" x="877.02" y="1479.5" as="geometry" />
+        </mxCell>
+        <mxCell id="viewToWeb" edge="1" parent="1" source="viewer" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.25;exitPerimeter=0;entryPerimeter=0;" target="browser">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="607.93" y="478.8" />
+              <mxPoint x="607.93" y="498" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="streamToWeb" edge="1" parent="1" source="streamer" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.75;exitPerimeter=0;entryPerimeter=0;" target="browser">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="644.3799999999999" y="592.4" />
+              <mxPoint x="644.3799999999999" y="552.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dnsLookup" edge="1" parent="1" source="browser" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.35;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="dns">
+          <mxGeometry relative="1" x="-0.0004" as="geometry">
+            <Array as="points">
+              <mxPoint x="1228.9" y="512.8" />
+              <mxPoint x="1228.9" y="467.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dnsFlow" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#306ba5;fontStyle=0;connectable=0;" value="DNS · api.twitch-clone.com" vertex="1">
+          <mxGeometry height="30.4" width="238.95" x="1118.23" y="421.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cdnUse" edge="1" parent="1" source="browser" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.76;exitY=0;entryX=0.5;entryY=0;exitPerimeter=0;startArrow=block;startFill=1;entryDx=0;entryDy=0;" target="cdn">
+          <mxGeometry relative="1" x="0.3958" as="geometry">
+            <Array as="points">
+              <mxPoint x="1002.1299999999999" y="406.8" />
+              <mxPoint x="2448.53" y="406.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cdnFlow" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=#7355ad;fontStyle=0;connectable=0;" value="HTTPS · интерфейс и видео" vertex="1">
+          <mxGeometry height="35.2" width="508.95" x="1955.23" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="obsSetup" edge="1" parent="1" source="browser" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1.001;exitY=0.641;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 5;exitDx=0;exitDy=0;" target="obs">
+          <mxGeometry relative="1" x="0.0929" as="geometry" />
+        </mxCell>
+        <mxCell id="obsFlow" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#7355ad;fontStyle=0;connectable=0;" value="Стример переносит домен и ключ из панели в OBS" vertex="1">
+          <mxGeometry height="40" width="769.5" x="1282.93" y="534.64" as="geometry" />
+        </mxCell>
+        <mxCell id="regionalHttp" edge="1" parent="1" source="browser" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;;exitX=0.3;exitY=1;entryX=0.25;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;startArrow=block;startFill=1;" target="regionBand" value="HTTPS · API">
+          <mxGeometry relative="1" y="-14" as="geometry">
+            <Array as="points">
+              <mxPoint x="855.26" y="720" />
+              <mxPoint x="820.25" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="browseChat" edge="1" parent="1" source="browser" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;;exitX=0.7;exitY=1;entryX=0.36;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;startArrow=block;startFill=1;" target="regionBand" value="WSS · чат">
+          <mxGeometry relative="1" y="-14" as="geometry">
+            <Array as="points">
+              <mxPoint x="982.94" y="745" />
+              <mxPoint x="1086.56" y="745" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rtmps" edge="1" parent="1" source="obs" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;;exitX=0.5;exitY=1;entryX=0.7398719537381248;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;" target="regionBand" value="RTMPS · исходный поток">
+          <mxGeometry relative="1" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="cdnShield" edge="1" parent="1" source="cdn" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;;exitX=0.5;exitY=1;entryX=0.9225485336637752;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;startArrow=block;startFill=1;" target="regionBand" value="Промах CDN · HLS">
+          <mxGeometry relative="1" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="masters" edge="1" parent="1" source="regionBand" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;;exitX=0.06985543163981826;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;startArrow=block;startFill=1;" target="controlApi" value="Мастер-данные / домены">
+          <mxGeometry relative="1" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="publish" edge="1" parent="1" source="regionBand" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;;exitX=0.5827748864105741;exitY=1;entryX=0.2;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;" target="kafka" value="Запись в Kafka">
+          <mxGeometry relative="1" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="events" edge="1" parent="1" source="kafka" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;;exitX=0.8;exitY=0;entryX=0.6666014043783561;entryY=1;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;" target="regionBand" value="События чата">
+          <mxGeometry relative="1" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="olderHistory" edge="1" parent="1" source="regionBand" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;dashed=1;dashPattern=6 5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;;exitX=0.9479553903345725;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;" target="chatPool" value="История при промахе Redis">
+          <mxGeometry relative="1" y="-14" as="geometry">
+            <Array as="points">
+              <mxPoint x="2510" y="1391.42" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="resolveDomain" edge="1" parent="1" source="controlApi" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="routing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="registryRead" edge="1" parent="1" source="routing" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="registry" value="Запись&lt;br&gt;и чтение">
+          <mxGeometry relative="1" as="geometry" y="-16" />
+        </mxCell>
+        <mxCell id="masterSql" edge="1" parent="1" source="controlApi" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="corePool">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="querySql" edge="1" parent="1" source="corePool" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;labelBackgroundColor=#ffffff;fontSize=14;fontColor=#334155;" target="coreDb" value="SQL">
+          <mxGeometry relative="1" y="-11" as="geometry" />
+        </mxCell>
+        <mxCell id="replicateCore" edge="1" parent="1" source="coreDb" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;dashed=1;dashPattern=6 5;;exitX=0.25;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;fontSize=20;labelBackgroundColor=#ffffff;" target="regionBand" value="Асинхронная репликация WAL">
+          <mxGeometry relative="1" x="0.4065" y="-14" as="geometry">
+            <Array as="points">
+              <mxPoint x="762" y="1567.7" />
+              <mxPoint x="2699.3" y="1567.7" />
+              <mxPoint x="2699.3" y="905" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="startsSql" edge="1" parent="1" source="startWorker" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;labelBackgroundColor=#ffffff;fontSize=14;fontColor=#334155;" target="corePool" value="STREAMS / FOLLOWS">
+          <mxGeometry relative="1" x="0.5273" y="18" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1306.2" y="1456.4" />
+              <mxPoint x="384.1" y="1456.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kafkaHistory" edge="1" parent="1" source="kafka" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="chatWriter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="chatPoolLink" edge="1" parent="1" source="chatWriter" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;labelBackgroundColor=#ffffff;fontSize=14;fontColor=#334155;" target="chatPool" value="Запись MESSAGES">
+          <mxGeometry relative="1" y="-11" as="geometry" />
+        </mxCell>
+        <mxCell id="chatStore" edge="1" parent="1" source="chatPool" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="chatDb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="coreBackups" edge="1" parent="1" source="coreDb" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#64778c;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.83;exitY=1;exitPerimeter=0;dashed=1;dashPattern=6 5;entryX=0.152;entryY=0.011;entryDx=0;entryDy=0;entryPerimeter=0;" target="sqlBackup">
+          <mxGeometry relative="1" x="-0.3758" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1037.6799999999998" y="1495.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="chatBackups" edge="1" parent="1" source="chatDb" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#64778c;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=1;entryY=0.5;dashed=1;dashPattern=6 5;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" target="sqlBackup">
+          <mxGeometry relative="1" x="0.4047" as="geometry">
+            <Array as="points">
+              <mxPoint x="1727.4199999999998" y="1490" />
+              <mxPoint x="1729.9199999999998" y="1490" />
+              <mxPoint x="1729.9199999999998" y="1511.1999999999998" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="regionHeartbeat" source="regionBand" target="routing" value="Heartbeat и загрузка · каждые 5 с" edge="1" parent="1" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeColor=#187e84;fontColor=#125b61;strokeWidth=2;dashed=1;dashPattern=6 5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fontSize=17;labelBackgroundColor=#ffffff;exitX=0.24913258983890954;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" x="0" y="-14" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="architecture" name="01 Архитектура по слоям">
+    <mxGraphModel dx="3282" dy="1767" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2880" pageHeight="2995" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="clientBand" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#b9c8d8;connectable=1;movable=1;html=1;align=center;verticalAlign=middle;fontSize=38;fontStyle=1;fontColor=#172c46;" value="СЛОЙ 1 · Зритель и внешние точки входа" vertex="1">
+          <mxGeometry height="123.48" width="2644.08" x="79.38" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="regionBand" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#b9c8d8;connectable=0;movable=0;" value="" vertex="1">
+          <mxGeometry height="1427.77" width="2689.8" x="63.44" y="626.25" as="geometry" />
+        </mxCell>
+        <mxCell id="regionBandTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#344b62;fontStyle=1;connectable=0;" value="СЛОЙ 2   Сингапур · устройство регионального ДЦ" vertex="1">
+          <mxGeometry height="44.08" width="506.94" x="75.63000000000001" y="625.59" as="geometry" />
+        </mxCell>
+        <mxCell id="col3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#214c73;fontStyle=1;connectable=0;" value="ЛОКАЛЬНЫЕ ДАННЫЕ" vertex="1">
+          <mxGeometry height="38" width="666.83" x="2069.9500000000003" y="637.11" as="geometry" />
+        </mxCell>
+        <mxCell id="apiLane" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#9ebcde;connectable=0;movable=0;" value="" vertex="1">
+          <mxGeometry height="514.93" width="2592.9" x="104.97" y="669.01" as="geometry" />
+        </mxCell>
+        <mxCell id="apiLaneTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#1d4168;fontStyle=1;connectable=0;" value="01   HTTP API" vertex="1">
+          <mxGeometry height="44.08" width="117.88" x="152.83000000000004" y="676.46" as="geometry" />
+        </mxCell>
+        <mxCell id="chatLane" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#94c7b4;connectable=0;movable=0;" value="" vertex="1">
+          <mxGeometry height="306.49" width="2592.9" x="104.97" y="1200.16" as="geometry" />
+        </mxCell>
+        <mxCell id="chatLaneTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#205143;fontStyle=1;connectable=0;" value="02   Чат в реальном времени" vertex="1">
+          <mxGeometry height="44.08" width="315" x="154.46000000000004" y="1208.35" as="geometry" />
+        </mxCell>
+        <mxCell id="videoLane" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#b9abe4;connectable=0;movable=0;" value="" vertex="1">
+          <mxGeometry height="510.51" width="2592.9" x="104.97" y="1524.16" as="geometry" />
+        </mxCell>
+        <mxCell id="videoLaneTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#483373;fontStyle=1;connectable=0;" value="03   Приём, хранение и выдача видео" vertex="1">
+          <mxGeometry height="44.08" width="346.89" x="148.25" y="1532.41" as="geometry" />
+        </mxCell>
+        <mxCell id="apiBoundary" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#f2f7ff;strokeColor=#c2d6ed;connectable=0;movable=0;" value="" vertex="1">
+          <mxGeometry height="477.71" width="1442.96" x="521.36" y="682.65" as="geometry" />
+        </mxCell>
+        <mxCell id="apiBoundaryTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#1d4168;fontStyle=1;connectable=0;" value="Региональное приложение API" vertex="1">
+          <mxGeometry height="47.12" width="1427.38" x="581.0899999999999" y="714.01" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Обработчики HTTP&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;выбор обработчика по запросу&lt;br&gt;ответ клиенту из региона&lt;/span&gt;" vertex="1">
+          <mxGeometry height="92.72" width="285" x="648.2299999999999" y="871.82" as="geometry" />
+        </mxCell>
+        <mxCell id="catalog" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;p&gt;&lt;font style=&quot;line-height: 0%;&quot;&gt;&lt;b style=&quot;&quot;&gt;Каталог и поиск&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;font style=&quot;font-size: 15px; line-height: 0%;&quot;&gt;&lt;span style=&quot;color: rgb(69, 87, 107);&quot;&gt;кеш карточек → локальная БД&lt;br&gt;&lt;/span&gt;&lt;/font&gt;&lt;font style=&quot;font-size: 15px; line-height: 0%;&quot;&gt;&lt;span style=&quot;color: rgb(69, 87, 107);&quot;&gt;при отставании реплики → primary&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="79.4" width="355" x="993.1199999999999" y="775.93" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Авторизация&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;вход и обновление сессий · USERS / SESSIONS&lt;/span&gt;" vertex="1">
+          <mxGeometry height="92.72" width="435" x="1520.79" y="771.56" as="geometry" />
+        </mxCell>
+        <mxCell id="follows" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Подписки&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;запись и чтение после записи · FOLLOWS&lt;/span&gt;" vertex="1">
+          <mxGeometry height="67.1" width="350" x="995.6199999999999" y="971.57" as="geometry" />
+        </mxCell>
+        <mxCell id="streams" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Эфиры · VOD · клипы&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;origin_region · метаданные · домены · клипы&lt;/span&gt;" vertex="1">
+          <mxGeometry height="67.1" width="435" x="1520.79" y="972.36" as="geometry" />
+        </mxCell>
+        <mxCell id="masterClient" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Вызов управляющего API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;записи, чтение сразу после записи, запрос домена&lt;/span&gt;" vertex="1">
+          <mxGeometry height="53.68" width="465" x="1217" y="1098.17" as="geometry" />
+        </mxCell>
+        <mxCell id="regionalPool" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#344b62;fillColor=#edf1f6;strokeColor=#b9c8d8;strokeWidth=1.5;" value="&lt;b&gt;PgBouncer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;read-only endpoint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="73.2" width="205" x="2079.8300000000004" y="769.53" as="geometry" />
+        </mxCell>
+        <mxCell id="regionalCore" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Core PostgreSQL&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;Локальная async-реплика · read-only&lt;br&gt;Каталог и метаданные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100.04" width="330" x="2352.0000000000005" y="756.11" as="geometry" />
+        </mxCell>
+        <mxCell id="sharedRedis" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=13;fillColor=#fffaf2;strokeColor=#dec397;connectable=0;movable=0;" value="" vertex="1">
+          <mxGeometry height="558.98" width="586.8" x="2058" y="890.54" as="geometry" />
+        </mxCell>
+        <mxCell id="redisTitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=21;fontColor=#614823;fontStyle=1;connectable=0;" value="Redis Cluster в Сингапуре" vertex="1">
+          <mxGeometry height="44.08" width="330" x="2079.83" y="904.44" as="geometry" />
+        </mxCell>
+        <mxCell id="redisDesc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=#765d3a;fontStyle=0;connectable=0;" value="Один кластер · 3 master + 3 replica" vertex="1">
+          <mxGeometry height="36.48" width="268.71" x="2082.69" y="944" as="geometry" />
+        </mxCell>
+        <mxCell id="apiRedis" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Кеш карточек&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;CACHE · entity:type:id&lt;br&gt;карточки пользователей и каналов&lt;/span&gt;" vertex="1">
+          <mxGeometry height="81.74" width="440" x="2173.4000000000005" y="1026.96" as="geometry" />
+        </mxCell>
+        <mxCell id="chatRedis" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Хвост чата&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;tail:channel_id · ZSET + HASH&lt;br&gt;до 100 последних сообщений на канал&lt;/span&gt;" vertex="1">
+          <mxGeometry height="111.02" width="440" x="2176.28" y="1274.31" as="geometry" />
+        </mxCell>
+        <mxCell id="redisScope" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#986826;fontStyle=0;connectable=0;" value="Ключи кеша и хвоста разделены внутри общего кластера." vertex="1">
+          <mxGeometry height="38" width="627.18" x="2082.69" y="1395.13" as="geometry" />
+        </mxCell>
+        <mxCell id="chat" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#205143;fillColor=#e8f6f1;strokeColor=#94c7b4;strokeWidth=1.5;" value="&lt;b&gt;Чат-шлюз&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;NGINX принимает WSS&lt;br&gt;Chat gateway ведёт подписки и обрабатывает сообщения&lt;/span&gt;" vertex="1">
+          <mxGeometry height="101.26" width="325" x="257.57000000000005" y="1294.55" as="geometry" />
+        </mxCell>
+        <mxCell id="fan" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#205143;fillColor=#e8f6f1;strokeColor=#94c7b4;strokeWidth=1.5;" value="&lt;b&gt;Региональный fan-out&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;читает сообщения из Kafka&lt;br&gt;рассылает по подписанным gateway&lt;/span&gt;" vertex="1">
+          <mxGeometry height="101.26" width="365" x="908.7099999999999" y="1294.55" as="geometry" />
+        </mxCell>
+        <mxCell id="wsState" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;WS_BUFFER · RAM&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;сокеты и очередь отправки gateway&lt;/span&gt;" vertex="1">
+          <mxGeometry height="64.66" width="310" x="265.07000000000005" y="1435.92" as="geometry" />
+        </mxCell>
+        <mxCell id="fanState" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;FANOUT_ROUTES · RAM&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;карта «канал → шлюзы» у worker&lt;/span&gt;" vertex="1">
+          <mxGeometry height="64.66" width="365" x="1414.52" y="1435.92" as="geometry" />
+        </mxCell>
+        <mxCell id="ingest" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;RTMPS ingest&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;проверяет ключ, выбирает worker&lt;br&gt;состояние соединения в RAM&lt;/span&gt;" vertex="1">
+          <mxGeometry height="87.84" width="295" x="234.23000000000002" y="1630.05" as="geometry" />
+        </mxCell>
+        <mxCell id="ffmpeg" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;FFmpeg&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;3 варианта&lt;br&gt;качества&lt;/span&gt;" vertex="1">
+          <mxGeometry height="87.84" width="155" x="751.6399999999999" y="1630.05" as="geometry" />
+        </mxCell>
+        <mxCell id="packager" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;HLS packager&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;пишет сегменты 2 с и плейлисты&lt;/span&gt;" vertex="1">
+          <mxGeometry height="87.84" width="305" x="1082.73" y="1630.05" as="geometry" />
+        </mxCell>
+        <mxCell id="live" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Региональный S3 · bucket live-hls&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;NVMe · HLS-сегменты и плейлисты&lt;br&gt;Последние 10 минут · 2 копии в разных стойках&lt;/span&gt;" vertex="1">
+          <mxGeometry height="104.92" width="445" x="2163.3" y="1614.14" as="geometry" />
+        </mxCell>
+        <mxCell id="mediaShield" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;Media shield&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;кеш HLS и объединение промахов&lt;br&gt;live → origin по origin_region&lt;/span&gt;" vertex="1">
+          <mxGeometry height="97.6" width="305" x="229.23000000000002" y="1801.54" as="geometry" />
+        </mxCell>
+        <mxCell id="origin" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;Media origin&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;читает live с NVMe&lt;br&gt;VOD и клипы — через RGW&lt;/span&gt;" vertex="1">
+          <mxGeometry height="97.6" width="315" x="634.8599999999999" y="1801.54" as="geometry" />
+        </mxCell>
+        <mxCell id="rgw" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;Ceph RGW + внутренний L7&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;S3-вход для чтения и записи&lt;/span&gt;" vertex="1">
+          <mxGeometry height="97.6" width="335" x="1711.24" y="1801.54" as="geometry" />
+        </mxCell>
+        <mxCell id="osd" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#614823;fillColor=#fff4e3;strokeColor=#dbc098;strokeWidth=1.5;" value="&lt;b&gt;Ceph OSD&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;MEDIA_FILES · EC 8+3&lt;br&gt;VOD, клипы, изображения, манифесты&lt;/span&gt;" vertex="1">
+          <mxGeometry height="97.6" width="430" x="2170.78" y="1801.54" as="geometry" />
+        </mxCell>
+        <mxCell id="clips" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;Worker клипов&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;читает исходник и сохраняет клип&lt;/span&gt;" vertex="1">
+          <mxGeometry height="64.66" width="350" x="1822.04" y="1956.72" as="geometry" />
+        </mxCell>
+        <mxCell id="ttl" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#483373;fillColor=#f0edfc;strokeColor=#b9abe4;strokeWidth=1.5;" value="&lt;b&gt;Worker хранения&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;удаляет истёкшие VOD&lt;/span&gt;" vertex="1">
+          <mxGeometry height="64.66" width="310" x="1498.99" y="1956.72" as="geometry" />
+        </mxCell>
+        <mxCell id="cephControl" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#344b62;fillColor=#edf1f6;strokeColor=#b9c8d8;strokeWidth=1.5;" value="&lt;b&gt;Ceph MON / MGR&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;кворум и управление кластером&lt;/span&gt;" vertex="1">
+          <mxGeometry height="64.66" width="385" x="2193.3" y="1956.72" as="geometry" />
+        </mxCell>
+        <mxCell id="commonBand" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;fillColor=#f9fbfe;strokeColor=#b9c8d8;connectable=1;movable=1;html=1;align=center;verticalAlign=middle;fontSize=38;fontStyle=1;fontColor=#172c46;" value="СЛОЙ 3 · Франкфурт" vertex="1">
+          <mxGeometry height="102.31" width="2470.78" x="134" y="2088" as="geometry" />
+        </mxCell>
+        <mxCell id="regionalHttp" edge="1" parent="1" source="clientBand" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;entryX=0.5;entryY=0;entryPerimeter=0;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;;fontSize=17;labelBackgroundColor=#ffffff;startArrow=block;startFill=1;exitX=0.116;exitY=0.991;exitDx=0;exitDy=0;exitPerimeter=0;" target="nginx" value="HTTPS · API">
+          <mxGeometry relative="1" y="-12" as="geometry">
+            <mxPoint x="386.66" y="543.68" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="browseChat" edge="1" parent="1" source="clientBand" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;entryX=0;entryY=0.5;entryPerimeter=0;;exitX=0.078;exitY=0.997;exitPerimeter=0;fontSize=17;labelBackgroundColor=#ffffff;startArrow=block;startFill=1;exitDx=0;exitDy=0;" target="chat" value="WSS · чат">
+          <mxGeometry relative="1" x="0.0748" y="16" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="285.6" y="825.6" />
+              <mxPoint x="141.5" y="825.6" />
+              <mxPoint x="141.5" y="1345.2" />
+            </Array>
+            <mxPoint x="206.57240000000104" y="543.6799999999998" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rtmps" edge="1" parent="1" source="clientBand" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;entryX=0;entryY=0.5;entryDx=0;entryDy=0;;exitX=0.027;exitY=0.999;exitPerimeter=0;fontSize=17;labelBackgroundColor=#ffffff;exitDx=0;exitDy=0;" target="ingest" value="RTMPS ·&amp;nbsp;&lt;div&gt;исходный поток&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.8329" y="-33" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="150.8" y="604.1" />
+              <mxPoint x="53.7" y="604.1" />
+              <mxPoint x="53.7" y="1674" />
+            </Array>
+            <mxPoint x="153.69080000000042" y="543.6799999999998" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cdnShield" edge="1" parent="1" source="clientBand" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;entryX=0;entryY=0.5;entryDx=0;entryDy=0;;exitX=0.042;exitY=1.015;exitPerimeter=0;fontSize=17;labelBackgroundColor=#ffffff;startArrow=block;startFill=1;exitDx=0;exitDy=0;" target="mediaShield" value="Промах CDN · HLS">
+          <mxGeometry relative="1" x="0.8925" y="-26" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="190.4" y="613.4" />
+              <mxPoint x="103.5" y="613.4" />
+              <mxPoint x="103.5" y="1850.3" />
+            </Array>
+            <mxPoint x="193.35200000000088" y="543.6799999999998" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="regionalProxy" edge="1" parent="1" source="nginx" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="httpHandlers" edge="1" parent="1" source="api" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0;entryY=0.412;exitDx=0;exitDy=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="catalog">
+          <mxGeometry relative="1" x="0.5731" as="geometry">
+            <Array as="points">
+              <mxPoint x="790.77" y="809.16" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dispatchAuth" edge="1" parent="1" source="api" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.333;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.51;entryY=1;entryPerimeter=0;" target="auth">
+          <mxGeometry relative="1" x="-0.083" as="geometry">
+            <Array as="points">
+              <mxPoint x="925.68" y="901.04" />
+              <mxPoint x="1732.23" y="901.04" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dispatchFollows" edge="1" parent="1" source="api" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=0;entryY=0.5;entryPerimeter=0;exitDx=0;exitDy=0;" target="follows">
+          <mxGeometry relative="1" x="0.1822" as="geometry">
+            <Array as="points">
+              <mxPoint x="790.77" y="1005.17" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dispatchStreams" edge="1" parent="1" source="api" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.998;exitY=0.646;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;" target="streams">
+          <mxGeometry relative="1" x="-0.0289" as="geometry">
+            <Array as="points">
+              <mxPoint x="952.68" y="932.19" />
+              <mxPoint x="1728.6" y="932.19" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="catalogCache" edge="1" parent="1" source="catalog" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.896;exitY=0.005;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;exitDx=0;exitDy=0;" target="apiRedis">
+          <mxGeometry relative="1" x="0.0001" as="geometry">
+            <Array as="points">
+              <mxPoint x="1311.2" y="744.3" />
+              <mxPoint x="2047.5" y="744.3" />
+              <mxPoint x="2047.5" y="1067.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="catalogSql" edge="1" parent="1" source="catalog" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0.5;entryY=0;startArrow=block;startFill=1;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" target="regionalPool">
+          <mxGeometry relative="1" x="0.0089" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170.6399999999999" y="714.9" />
+              <mxPoint x="2182.3" y="714.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="regionalSql" edge="1" parent="1" source="regionalPool" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="regionalCore">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="localDbRead" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#986826;fontStyle=0;connectable=0;" value="При промахе Redis · чтение реплики" vertex="1">
+          <mxGeometry height="36.48" width="568.31" x="1522.1699999999998" y="669.94" as="geometry" />
+        </mxCell>
+        <mxCell id="cacheRead" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#986826;fontStyle=0;connectable=0;" value="Чтение и заполнение кеша" vertex="1">
+          <mxGeometry height="33.44" width="348.44" x="1222.07" y="681.78" as="geometry" />
+        </mxCell>
+        <mxCell id="authMaster" edge="1" parent="1" source="auth" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;labelBackgroundColor=#ffffff;fontSize=14;fontColor=#334155;exitDx=0;exitDy=0;entryX=0.559;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;" target="masterClient" value="USERS / SESSIONS">
+          <mxGeometry relative="1" x="0.0739" y="18" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="followsMaster" edge="1" parent="1" source="follows" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;labelBackgroundColor=#ffffff;fontSize=14;fontColor=#334155;entryDx=0;entryDy=0;" target="masterClient" value="FOLLOWS">
+          <mxGeometry relative="1" x="0.0375" y="-11" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170.6399999999999" y="1124.97" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="streamsMaster" edge="1" parent="1" source="streams" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.483;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;labelBackgroundColor=#ffffff;fontSize=14;fontColor=#334155;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="masterClient" value="STREAMS / VODS / CLIPS">
+          <mxGeometry relative="1" x="-0.2084" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1722.4199999999998" y="1124.97" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="catalogFallback" edge="1" parent="1" source="catalog" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1.001;exitY=0.524;entryX=0.389;entryY=0.037;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 5;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" target="masterClient">
+          <mxGeometry relative="1" x="0.0016" as="geometry" />
+        </mxCell>
+        <mxCell id="fanChat" edge="1" parent="1" source="fan" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="chat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fanLabel" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#237562;fontStyle=0;connectable=0;" value="Fan-out → доставка событий" vertex="1">
+          <mxGeometry height="34.96" width="215.43" x="641.57" y="1312.34" as="geometry" />
+        </mxCell>
+        <mxCell id="chatRam" edge="1" parent="1" source="chat" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="wsState">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fanRam" edge="1" parent="1" source="fan" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="fanState">
+          <mxGeometry relative="1" x="0.0002" as="geometry">
+            <Array as="points">
+              <mxPoint x="1091.2" y="1418.1" />
+              <mxPoint x="1597" y="1418.1" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tailRead" edge="1" parent="1" source="chat" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0.36;entryY=0;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="chatRedis">
+          <mxGeometry relative="1" x="-0.0003" as="geometry">
+            <Array as="points">
+              <mxPoint x="420.05000000000007" y="1244.48" />
+              <mxPoint x="2328.6600000000003" y="1244.48" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="historyTailLabel" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#986826;fontStyle=0;connectable=0;" value="Gateway читает хвост при открытии чата" vertex="1">
+          <mxGeometry height="36.48" width="613.97" x="1011.4499999999999" y="1215.83" as="geometry" />
+        </mxCell>
+        <mxCell id="tailAppend" edge="1" parent="1" source="fan" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.653846;exitPerimeter=0;entryPerimeter=0;" target="chatRedis">
+          <mxGeometry relative="1" x="-0.0003" as="geometry">
+            <Array as="points">
+              <mxPoint x="2169.6" y="1345.2" />
+              <mxPoint x="2169.6" y="1346.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tailWrite" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#237562;fontStyle=0;connectable=0;" value="Обновляет хвост" vertex="1">
+          <mxGeometry height="33.44" width="374.87" x="1757.1799999999998" y="1341.2" as="geometry" />
+        </mxCell>
+        <mxCell id="readIngestRaw" edge="1" parent="1" source="ingest" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;entryPerimeter=0;labelBackgroundColor=#ffffff;fontSize=14;exitDx=0;exitDy=0;" target="ffmpeg" value="&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;Фрагменты через s3 бакет&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.1403" y="-13" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="781.7199999999999" y="1674.46" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pack" edge="1" parent="1" source="ffmpeg" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="packager">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="saveLive" edge="1" parent="1" source="packager" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="live">
+          <mxGeometry relative="1" x="-0.1263" as="geometry">
+            <Array as="points">
+              <mxPoint x="1235.23" y="1554.57" />
+              <mxPoint x="2385.82" y="1554.57" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="writeLive" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#7355ad;fontStyle=0;connectable=0;" value="S3 PUT · live-сегменты и плейлисты" vertex="1">
+          <mxGeometry height="38" width="457.77" x="1728.77" y="1553.97" as="geometry" />
+        </mxCell>
+        <mxCell id="writeVod" edge="1" parent="1" source="packager" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.75;entryX=0.5;entryY=0;entryPerimeter=0;exitDx=0;exitDy=0;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;" target="rgw" value="Запись минутных объектов VOD">
+          <mxGeometry relative="1" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="shieldOrigin" edge="1" parent="1" source="mediaShield" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="origin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="liveRead" edge="1" parent="1" source="origin" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryDx=0;entryDy=0;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;" target="live" value="S3 GET · live-сегменты и плейлисты">
+          <mxGeometry relative="1" y="-12" as="geometry">
+            <Array as="points">
+              <mxPoint x="792.3899999999999" y="1778.75" />
+              <mxPoint x="2385.82" y="1778.75" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vodRead" edge="1" parent="1" source="origin" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;" target="rgw" value="Чтение VOD и клипов · S3 GET">
+          <mxGeometry relative="1" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="rgwOsd" edge="1" parent="1" source="rgw" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="osd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="clipIo" edge="1" parent="1" source="clips" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0.58;entryY=1.011;startArrow=block;startFill=1;entryDx=0;entryDy=0;exitDx=0;exitDy=0;entryPerimeter=0;" target="rgw">
+          <mxGeometry relative="1" x="0.4422" as="geometry">
+            <Array as="points">
+              <mxPoint x="1975.99" y="1924.9" />
+              <mxPoint x="1883.73" y="1924.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="expireVod" edge="1" parent="1" source="ttl" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.493;exitY=0.014;entryX=0.345;entryY=0.992;exitPerimeter=0;entryPerimeter=0;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" target="rgw">
+          <mxGeometry relative="1" x="0.1993" as="geometry">
+            <Array as="points">
+              <mxPoint x="1688.32" y="1931.25" />
+              <mxPoint x="1823.8799999999999" y="1931.25" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cephQuorum" edge="1" parent="1" source="cephControl" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#64778c;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="osd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="masters" edge="1" parent="1" source="masterClient" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;exitPerimeter=0;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;;fontSize=17;labelBackgroundColor=#ffffff;startArrow=block;startFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="commonBand" value="Мастер-данные / домены">
+          <mxGeometry relative="1" x="-0.1872" y="-22" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="1449.5" y="1179.1" />
+              <mxPoint x="32.9" y="1179.1" />
+              <mxPoint x="32.9" y="2139.2" />
+            </Array>
+            <mxPoint x="135.14" y="2261.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publish" edge="1" parent="1" source="chat" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.85;exitDx=0;exitDy=0;;fontSize=17;labelBackgroundColor=#ffffff;entryX=0.336;entryY=0.01;entryDx=0;entryDy=0;entryPerimeter=0;" target="commonBand" value="Запись в Kafka">
+          <mxGeometry relative="1" x="-0.4646" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="642.2" y="1380.6" />
+              <mxPoint x="642.2" y="1448.8" />
+              <mxPoint x="965.2" y="1448.8" />
+            </Array>
+            <mxPoint x="986.27" y="2183.95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="events" edge="1" parent="1" source="commonBand" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#237562;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;entryX=0.25;entryY=1;entryDx=0;entryDy=0;;fontSize=17;labelBackgroundColor=#ffffff;exitX=0.35;exitY=-0.012;exitDx=0;exitDy=0;exitPerimeter=0;" target="fan" value="События чата">
+          <mxGeometry relative="1" x="0.7761" y="-51" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1000.55" y="2183.95" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="olderHistory" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;dashed=1;dashPattern=6 5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;;fontSize=17;labelBackgroundColor=#ffffff;entryX=0.184;entryY=-0.007;entryDx=0;entryDy=0;entryPerimeter=0;" target="commonBand" value="История из PostgreSQL при промахе Redis">
+          <mxGeometry relative="1" x="-0.3346" y="12" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="487.1" y="1418.8" />
+              <mxPoint x="589.6" y="1418.8" />
+            </Array>
+            <mxPoint x="487.12000000000006" y="1393.02" as="sourcePoint" />
+            <mxPoint x="591.6099999999999" y="2182.41" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="clipJob" edge="1" parent="1" source="streams" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#7355ad;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0.71;entryY=-0.005;exitPerimeter=0;startArrow=block;startFill=1;dashed=1;dashPattern=6 5;entryDx=0;entryDy=0;entryPerimeter=0;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=15;" target="clips" value="Задание на клип / результат">
+          <mxGeometry relative="1" x="0.0195" y="-12" as="geometry">
+            <Array as="points">
+              <mxPoint x="2070.5" y="1005.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="streamReady" edge="1" parent="1" source="packager" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeWidth=1.8;strokeColor=#306ba5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;exitX=0.75;exitY=0;entryX=0.75;entryY=1;dashed=1;dashPattern=6 5;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" target="streams">
+          <mxGeometry relative="1" x="-0.3255" as="geometry">
+            <Array as="points">
+              <mxPoint x="1311.5" y="1280.6" />
+              <mxPoint x="1847" y="1280.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="streamReadyLabel" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#306ba5;fontStyle=0;connectable=0;" value="Первые сегменты → обновление origin_region" vertex="1">
+          <mxGeometry height="33.44" width="261.3" x="1324.1599999999999" y="1279.93" as="geometry" />
+        </mxCell>
+        <mxCell id="replicateCore" edge="1" parent="1" source="commonBand" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2.8;strokeColor=#986826;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=7;entryX=1;entryY=0.5;entryPerimeter=0;dashed=1;dashPattern=6 5;;fontSize=17;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="regionalCore" value="Асинхронная репликация WAL">
+          <mxGeometry relative="1" x="-0.9176" y="87" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="2728.8" y="2139.2" />
+              <mxPoint x="2728.8" y="806.1" />
+            </Array>
+            <mxPoint x="2600.1800000000003" y="2231.27" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="chatHeartbeat" edge="1" parent="1" source="chat" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeColor=#187e84;fontColor=#125b61;strokeWidth=2;dashed=1;dashPattern=6 5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fontSize=17;labelBackgroundColor=#ffffff;entryY=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.84;entryX=0.19062806077433037;" target="commonBand">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="605" y="1379.6084" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fanHeartbeat" edge="1" parent="1" source="fan" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeColor=#187e84;fontColor=#125b61;strokeWidth=2;dashed=1;dashPattern=6 5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fontSize=17;labelBackgroundColor=#ffffff;entryY=0;exitPerimeter=0;entryPerimeter=0;exitX=0.9;exitY=1;entryX=0.5164361051975489;" target="commonBand">
+          <mxGeometry relative="1" x="-0.0011" as="geometry">
+            <Array as="points">
+              <mxPoint x="1237.2" y="1469.9" />
+              <mxPoint x="1410" y="1469.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ingestHeartbeat" edge="1" parent="1" source="ingest" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeColor=#187e84;fontColor=#125b61;strokeWidth=2;dashed=1;dashPattern=6 5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fontSize=17;labelBackgroundColor=#ffffff;entryY=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.72;entryX=0.16755842284622668;" target="commonBand">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="548" y="1693.2948" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ffmpegHeartbeat" edge="1" parent="1" source="ffmpeg" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeColor=#187e84;fontColor=#125b61;strokeWidth=2;dashed=1;dashPattern=6 5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fontSize=17;labelBackgroundColor=#ffffff;entryY=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.78;entryX=0.34159253353192104;" target="commonBand">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="978" y="1698.5652" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="liveHeartbeat" edge="1" parent="1" source="live" style="edgeStyle=segmentEdgeStyle;rounded=1;html=1;strokeColor=#187e84;fontColor=#125b61;strokeWidth=2;dashed=1;dashPattern=6 5;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fontSize=17;labelBackgroundColor=#ffffff;entryY=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.78;entryX=0.9414031196626166;" target="commonBand">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2708" y="1695.9776000000002" />
+              <mxPoint x="2708" y="2066" />
+              <mxPoint x="2460" y="2066" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="heartbeatLegend" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontColor=#125b61;fillColor=#ffffff;connectable=0;" value="Бирюзовый пунктир · heartbeat и метрики каждые 5 с в Routing Service" vertex="1">
+          <mxGeometry height="30" width="710" x="1480" y="2041" as="geometry" />
+        </mxCell>
+        <mxCell id="nginx" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=11;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;fontSize=20;fontColor=#1d4168;fillColor=#eaf3ff;strokeColor=#9ebcde;strokeWidth=1.5;" value="&lt;b&gt;Региональный NGINX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#45576b&quot;&gt;HTTPS · TLS · rate limit&lt;br&gt;состояние соединений в RAM&lt;/span&gt;" vertex="1">
+          <mxGeometry height="92.72" width="310" x="231.66000000000003" y="871.82" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

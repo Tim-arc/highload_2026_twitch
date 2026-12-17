@@ -724,7 +724,7 @@ flowchart TD
 | CLIPS | Core PostgreSQL: PK `clip_id`; IDX `(stream_id, created_at DESC)`, `(creator_id, created_at DESC)`, `(channel_id, created_at DESC)` | `channel_id` денормализован из исходной трансляции для быстрого списка клипов канала |
 | MESSAGES | Chat PostgreSQL: PK `(day, channel_id, message_id)`; IDX `(channel_id, sequence DESC)` | RANGE по UTC-дню; 30–31 суточная секция; отдельный primary + sync-standby + async DR |
 | Кеш карточек и чата | Redis Cluster: `entity:type:id`, `tail:channel_id`; hash/string/ZSET | В каждом регионе 3 master + 3 replica; TTL и удаление старых сообщений |
-| Реестр кластеров | Redis Cluster: `node:id`, региональный endpoint, CPU/соединения/сеть/транскодирование, TTL 15 с | Обновление каждые 5 с; во Франкфурт передаются heartbeat всех регионов; API использует локальный снимок реестра |
+| Реестр кластеров | Redis Cluster: `node:id`, региональный endpoint, CPU/соединения/сеть/транскодирование, TTL 15 с | Региональные узлы отправляют heartbeat активному Routing Service каждые 5 с. Routing Service обновляет ключи реестра и читает снимок для маршрутизации (§7.1) |
 | Чат-события | Kafka: `chat.messages`, key `channel_id` | 64 partitions; RF=3, `acks=all`, `min.insync.replicas=2`; retention 24 ч |
 | MEDIA_FILES | Ceph RGW, S3 API: уникальный `object_key` и диапазон байтов | Хеш объекта распределяет данные внутри региона; EC 8+3 по стойкам; async-копия в парный регион |
 | LIVE_BUFFER и live-манифесты | NVMe + память media-серверов; `(stream_id, rendition, seq)` | Две копии в разных стойках; TTL 10 минут |
@@ -783,7 +783,9 @@ Ceph хранит бинарные данные с erasure coding 8+3: физи�
 
 GeoDNS выбирает доступный региональный L7-вход для первоначального запроса к `api.twitch-clone.com`. Региональный шлюз передаёт запрос активному API во Франкфурте или, после аварийного переключения, в Ашберне. При подключении к чату или подготовке эфира API вызывает Routing Service.
 
-**Входные данные.** Routing Service использует оценки RTT и снимок `CLUSTER_REGISTRY` в Redis. Heartbeat обновляется каждые 5 с, данные старше 15 с считаются устаревшими.
+**Источники метрик.** Каждые 5 с чат-шлюзы отправляют число открытых WSS-соединений и доступную ёмкость, а fan-out workers — скорость рассылки и загрузку. RTMPS-шлюзы передают число активных эфиров и загрузку сети, media-workers — свободную ёмкость транскодирования, узлы live-буфера — свободное место.
+
+Каждый узел отправляет свой heartbeat в активный Routing Service через внутренний API. Штатно приём идёт во Франкфурте, после переключения — в Ашберне. Routing Service обновляет запись `node:id` в `CLUSTER_REGISTRY` с TTL 15 с. Для выбора региона он использует снимок реестра и оценки RTT.
 
 1. Исключить недоступные регионы и регионы без актуальных данных для запрошенного типа соединения.
 2. Оценить ёмкость. Для чата учитываются открытые WebSocket-соединения, CPU, сеть, скорость fan-out и свободная ёмкость gateway. Для ingest проверяются RTMPS-шлюзы, мощность транскодирования, сеть и место в live-буфере.
